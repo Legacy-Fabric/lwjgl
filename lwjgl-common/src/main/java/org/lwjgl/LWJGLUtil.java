@@ -787,7 +787,7 @@ public class LWJGLUtil {
 		}
 
 		public boolean isOpenALShipped() {
-			return this != armel && this != ppc64el && this != unknown;
+			return this != armel && this != unknown;
 		}
 
 		public boolean match() {
