@@ -132,7 +132,7 @@ jobs:
             packages: gcc-riscv64-linux-gnu libc6-dev-riscv64-cross g++-riscv64-linux-gnu
             extra_java: 17
             vendor: temurin
-            args: -DtargetJavaHome="$JAVA_HOME_21_RISCV64" -DtargetArch=riscv64
+            args: -DtargetJavaHome="$JAVA_HOME_17_RISCV64" -DtargetArch=riscv64
     continue-on-error: true
     steps:
       - uses: actions/checkout@v7
